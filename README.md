@@ -3,18 +3,18 @@ About pycp2k-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/pycp2k-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/SINGROUP/pycp2k
+Home: https://www.cp2k.org/
 
-Package license: LGPL-3.0-only
+Package license: GPL-2.0-or-later
 
-Summary: Python Cp2k interface
+Summary: Direct, in-process Python interface to libcp2k
 
-Development: https://github.com/SINGROUP/pycp2k
+Development: https://github.com/cp2k/cp2k
 
-Documentation: https://github.com/SINGROUP/pycp2k
+Documentation: https://github.com/cp2k/cp2k/blob/master/python/README.md
 
-PYCP2K is a python package providing a dynamic object-oriented
-interface to CP2K, an atomistic and molecular simulation software.
+pycp2k calls the C API of libcp2k in the Python process using ctypes.
+The shared CP2K library and its numerical dependencies are installed separately.
 
 Current build status
 ====================
