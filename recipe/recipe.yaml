@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pycp2k
-  version: "0.3.0"
+  version: "0.3.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 8b1ebcdcc9326463fe90102a133142d1e5ae94d154689f6df9674851b0152fce
+  sha256: b2ebe00cbda65930e2fd8effeb5f7efc2c01aebf10a12833f8885e0e2f05c7b7
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
